@@ -1,0 +1,15 @@
+.env
+.venv
+venv
+.DS_Store
+**/__pycache__/
+**/build/
+**/.cursor/
+node_modules
+.github
+shell_server.egg-info
+.env.example
+.python-version
+mcpdoc
+playwright-mcp
+mcp-server-auth0-cloudflare

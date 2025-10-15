@@ -1,0 +1,8 @@
+README.md
+main.py
+pyproject.toml
+mcp_prompt.egg-info/PKG-INFO
+mcp_prompt.egg-info/SOURCES.txt
+mcp_prompt.egg-info/dependency_links.txt
+mcp_prompt.egg-info/requires.txt
+mcp_prompt.egg-info/top_level.txt

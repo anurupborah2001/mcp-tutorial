@@ -1,0 +1,40 @@
+[project]
+name = "mcp-tutorial-udemy"
+version = "0.1.0"
+description = "MCP Tutorial"
+authors = [
+    { name = "Anurup Borah", email = "anurupborah2001@gmail.com" }
+]
+readme = "README.md"
+requires-python = ">=3.10"
+
+
+[tool.poetry]
+name = "mcp-tutorial-udemy"
+version = "0.1.0"
+description = ""
+authors = ["anuborah <anuborah@sph.com.sg>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.12"
+langchain-mcp-adapters = "^0.1.7"
+langchain-openai = "^0.3.25"
+mcp = "^1.9.4"
+asyncio = "^3.4.3"
+langgraph = "^0.4.9"
+
+[tool.uv.workspace]
+members = [
+    "mcp-servers/quickstart-resources/weather-server-typescript/weather",
+    "mcp-servers/shell-server",
+    "langchain-mcp-adapters",
+    "langchain-mcp-adapters-tutorial",
+    "mcp-prompt",
+    "mcp-resource",
+]
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
